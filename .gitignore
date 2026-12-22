@@ -14,5 +14,4 @@ out/
 .next/
 
 # Environment variables
-.env
-.env.*
+config.bat
